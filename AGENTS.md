@@ -10,7 +10,7 @@
 - `docs/plans/gates/`: gate evidence, runbooks, and tracking ledgers.
 
 ## Quick Reference
-- Design reference: `docs/plans/architecture/2026-02-08-squadpy-design.md`.
+- Original design (February 2026; may be out of date): `docs/plans/architecture/2026-02-08-squadpy-design.md`.
 - Strategic roadmap: `docs/plans/architecture/2026-02-13-parity-and-beyond-roadmap.md`.
 - Runtime entrypoint: `python -m squadpy`.
 - Python runtime: 3.12+.
@@ -75,6 +75,7 @@
 ## Parity Program Workflow
 - For SquadJS/SquadTS parity work, treat `docs/plans/architecture/2026-02-13-parity-and-beyond-roadmap.md` as the strategic source of truth.
 - Treat `docs/plans/parity-tracker.md` as the execution source of truth for task status and acceptance criteria.
+- These plan docs describe intent as of their last edit. When one disagrees with the code, the code wins: say so, and update the doc in the same change.
 - When implementing parity tasks, reference the tracker ID (for example `P0-RCON-001`) in commit messages, PR notes, and handoff summaries.
 - Update checkbox status and acceptance notes in `docs/plans/parity-tracker.md` in the same change whenever practical.
 - If scope changes, update both roadmap and tracker to keep strategy and execution aligned.
